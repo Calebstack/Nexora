@@ -12,6 +12,8 @@ import sys
 import yaml
 
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parents[1]
 SPEC = ROOT / "docs" / "openapi.yaml"
 GO_OUTPUT = ROOT / "sdk-go" / "models.gen.go"
